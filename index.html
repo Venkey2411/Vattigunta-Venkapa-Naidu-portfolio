@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Venkapa Naidu | VBA Developer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Header */
+header {
+    background: #020617;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header p {
+    color: #38bdf8;
+}
+
+/* Navigation */
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    color: #38bdf8;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Sections */
+section {
+    display: none;
+    padding: 40px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* Buttons */
+.btn {
+    background: #38bdf8;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: black;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+}
+</style>
+
+<script>
+function showSection(id) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(sec => sec.style.display = "none");
+    document.getElementById(id).style.display = "block";
+}
+
+window.onload = function () {
+    showSection('home');
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Vattigunta Venkapa Naidu</h1>
+    <p>Excel VBA Developer | Automation Specialist</p>
+
+    <nav>
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('about')">About</a>
+        <a onclick="showSection('experience')">Experience</a>
+        <a onclick="showSection('projects')">Projects</a>
+        <a onclick="showSection('contact')">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+    <h2>Welcome</h2>
+    <div class="card">
+        <p>
+        I am a professional Excel VBA Developer with 3.5 years of experience in Infosys BPM.
+        I specialize in automation, data processing, and building efficient Excel-based solutions.
+        </p>
+
+        <p>
+        ✔ Open for Freelancing Projects  
+        ✔ Open for Full-Time Opportunities  
+        </p>
+
+        <a class="btn" onclick="showSection('contact')">Hire Me</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+        I have strong expertise in Excel VBA automation and business process optimization.
+        I help organizations reduce manual work and improve efficiency using automated solutions.
+        </p>
+
+        <p><b>Education:</b></p>
+        <p>B.Com (Computers)</p>
+        <p>MBA (Finance & HR)</p>
+
+        <p><b>Core Skills:</b></p>
+        <p>
+        Excel VBA, Macros, Data Automation, Reporting, Dashboards,
+        VLOOKUP, INDEX MATCH, Process Optimization
+        </p>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+        <h3>Infosys BPM Limited</h3>
+        <p>Experience: 3.5 Years</p>
+
+        <ul>
+            <li>Developed automation tools using VBA</li>
+            <li>Reduced manual effort by up to 70%</li>
+            <li>Handled large datasets efficiently</li>
+            <li>Created reusable macro-based tools</li>
+        </ul>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Automated Data Processing Tool</h3>
+        <p>Reduced manual effort by 80% using VBA automation.</p>
+    </div>
+
+    <div class="card">
+        <h3>Excel Dashboard Automation</h3>
+        <p>Created dynamic dashboards with auto-refresh functionality.</p>
+    </div>
+
+    <div class="card">
+        <h3>Bulk Data Extraction</h3>
+        <p>Extracted structured data from raw inputs using VBA scripts.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+        <p><b>Name:</b> Vattigunta Venkapa Naidu</p>
+        <p><b>Email:</b> vattigunta.vv@gmail.com</p>
+        <p><b>Phone:</b> 91-7032242820</p>
+        <p><b>LinkedIn:</b> your linkedin link</p>
+
+        <p style="margin-top:15px;">
+        Available for Freelance Projects & Full-Time Roles
+        </p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Venkapa Naidu | VBA Developer</p>
+</footer>
+
+</body>
+</html>
